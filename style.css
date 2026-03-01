@@ -1,0 +1,90 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+header {
+  background: #24292e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.profile, .stats {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.stats-boxes {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  background: #eaeaea;
+  padding: 15px;
+  border-radius: 8px;
+  width: 30%;
+  text-align: center;
+}
+
+.stat-box h3 {
+  font-size: 30px;
+  color: #2c7be5;
+}
+
+.data-stats {
+  background: #f0f0f0;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.github {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.github a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #2c7be5;
+}
+
+footer {
+  background: #24292e;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* 🌙 Dark Mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark header,
+.dark footer {
+  background: black;
+}
+
+.dark .profile,
+.dark .stats,
+.dark .stat-box,
+.dark .data-stats {
+  background: #1e1e1e;
+  color: white;
+}

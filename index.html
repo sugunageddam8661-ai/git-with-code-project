@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Git With Code – Data Statistics Project</title>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Git With Code</h1>
+  <p>Mini Project using HTML, CSS, JavaScript, Git & Data Statistics</p>
+  <button onclick="toggleDark()">🌙 Dark Mode</button>
+</header>
+
+<section class="profile">
+  <h2>Student Profile</h2>
+  <p><b>Name:</b> Your Name</p>
+  <p><b>Course:</b> B.Tech</p>
+  <p><b>Skills:</b> HTML, CSS, JavaScript, Git & GitHub</p>
+</section>
+
+<section class="stats">
+  <h2>Project Statistics</h2>
+
+  <div class="stats-boxes">
+    <div class="stat-box">
+      <h3 id="commits">0</h3>
+      <p>Total Commits</p>
+    </div>
+    <div class="stat-box">
+      <h3 id="files">0</h3>
+      <p>Total Files</p>
+    </div>
+    <div class="stat-box">
+      <h3 id="hours">0</h3>
+      <p>Hours Spent</p>
+    </div>
+  </div>
+
+  <div class="data-stats">
+    <h3>Data Statistics Analysis</h3>
+    <p id="percentage"></p>
+    <p id="average"></p>
+  </div>
+
+  <canvas id="statsChart"></canvas>
+</section>
+
+<section class="github">
+  <a href="https://github.com/USERNAME/git-with-code-project" target="_blank">
+    🔗 View Project on GitHub
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Git With Code Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
